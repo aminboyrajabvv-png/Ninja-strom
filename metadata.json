@@ -1,0 +1,6 @@
+{
+  "name": "Ultra Ninja Storm",
+  "description": "3D cel-shaded anime shinobi fighting game with Konoha 3D hub, 24 shinobi, Jutsu & Awakening combat, Rank/Classic/Training modes, Shop, Missions, and offline Wi-Fi LAN multiplayer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

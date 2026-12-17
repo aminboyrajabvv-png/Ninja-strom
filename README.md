@@ -1,11 +1,15 @@
-<div align="center">
+# Ultra Ninja Storm 3D
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Native Android 3D cel-shaded anime shinobi fighting game built with Kotlin, Jetpack Compose, OpenGL ES 2.0/3.0, procedural PCM audio synthesis, and offline Wi-Fi Hotspot LAN multiplayer.
 
-  <h1>Built with AI Studio</h2>
+## Implemented Features
+- **3D Cel-Shaded Anime Engine (`game/engine3d/`)**: Custom GLSL toon shader with 3-band lighting, rim glow, anime ink outlines, articulated 3D shinobi rigs, 8 distinct arenas, destructible pillars/crates/training posts, and ground craters.
+- **24-Character Roster (`game/data/ShinobiCatalog.kt`)**: 7 apprentice starters (Naruto, Sasuke, Sakura, Hinata, Kiba, Shikamaru, Choji) + 17 unlockable legendary shinobi, each with independent Lv.1–100 XP progression, progressive Jutsu tree, Ultimate Jutsu cinematic, and 4 Skins.
+- **Game Modes**: Story Intro Cinematic, Free-Roam 3D Konoha Hub, Rank Mode (15 progressive stages), Classic Mode, Training Mode (configurable dummy AI + practice checklist), and Offline Wi-Fi LAN Multiplayer (NSD + UDP discovery + TCP host-authoritative sync).
+- **Shop, Missions & Save (`game/storage/`)**: 8 weapons, skins, Daily/General/Achievement missions, versioned JSON autosave + backup slot + JSON export/import, and O'zbekcha / Русский / English localization.
 
-  <p>The fastest path from prompt to production with Gemini.</p>
-
-  <a href="https://aistudio.google.com/apps">Start building</a>
-
-</div>
+## Build APK Locally or via GitHub Actions
+```bash
+./gradlew :app:assembleDebug
+```
+The GitHub Actions workflow in `.github/workflows/android-build.yml` automatically builds and uploads `ultra-ninja-storm-debug-apk`.
